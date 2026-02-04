@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasar Digital - Jual & Sewa Slot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #da291c; --gold: #ffc107; --bg: #f8f9fa; }
+        body { font-family: 'Inter', sans-serif; margin: 0; background: var(--bg); color: #333; }
+        
+        /* Header */
+        header { background: white; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--primary); sticky; top: 0; z-index: 100; }
+        .logo { font-weight: 800; color: var(--primary); font-size: 1.2rem; }
+        .login-btn { background: #4285F4; color: white; border: none; padding: 8px 16px; border-radius: 20px; font-weight: 600; font-size: 12px; }
+
+        .container { padding: 15px; }
+        
+        /* Section Sponsor (Sematkan di Atas) */
+        .section-title { font-size: 16px; font-weight: bold; margin-bottom: 12px; display: flex; align-items: center; }
+        .badge-sponsor { background: var(--gold); color: #000; font-size: 10px; padding: 2px 8px; border-radius: 10px; margin-left: 8px; }
+
+        /* Grid ala Etsy */
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 30px; }
+        .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); position: relative; border: 1px solid #eee; }
+        .card img { width: 100%; height: 150px; object-fit: cover; }
+        .card-content { padding: 10px; }
+        .card-title { font-size: 13px; font-weight: 500; height: 38px; overflow: hidden; margin-bottom: 5px; }
+        .card-price { font-weight: 700; color: #111; font-size: 15px; }
+        
+        /* Label Sponsor Berbayar */
+        .pinned-label { position: absolute; top: 10px; left: 10px; background: rgba(255, 193, 7, 0.9); padding: 2px 8px; border-radius: 4px; font-size: 10px; font-weight: bold; }
+
+        /* Menu Berlangganan */
+        .promo-box { background: white; border: 2px solid var(--gold); padding: 15px; border-radius: 15px; text-align: center; margin-top: 20px; }
+        .btn-pay { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 8px; width: 100%; font-weight: bold; margin-top: 10px; }
+
+        /* Floating Action Button */
+        .fab { position: fixed; bottom: 25px; right: 25px; background: #000; color: white; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">PASARDIGITAL</div>
+    <button class="login-btn" onclick="googleLogin()">Masuk Google</button>
+</header>
+
+<div class="container">
+    <div class="section-title">⭐ SPONSOR UTAMA <span class="badge-sponsor">TERSEMAT</span></div>
+    <div class="grid">
+        <div class="card" style="border: 2px solid var(--gold);">
+            <div class="pinned-label">SPONSOR</div>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Produk">
+            <div class="card-content">
+                <div class="card-title">Jam Tangan Premium (Edisi Terbatas)</div>
+                <div class="card-price">Rp 1.500.000</div>
+            </div>
+        </div>
+        </div>
+
+    <div class="section-title">Produk Terbaru</div>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Produk">
+            <div class="card-content">
+                <div class="card-title">Headphones Wireless Bass Joss</div>
+                <div class="card-price">Rp 450.000</div>
+                <div style="font-size: 10px; color: red;">Berakhir dalam 3 hari</div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Produk">
+            <div class="card-content">
+                <div class="card-title">Sepatu Sport Merah Nyala</div>
+                <div class="card-price">Rp 890.000</div>
+                <div style="font-size: 10px; color: #777;">Aktif: 6 hari lagi</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="promo-box">
+        <h4 style="margin: 0;">🚀 Ingin Cepat Laku?</h4>
+        <p style="font-size: 12px; color: #666;">Sematkan postinganmu di paling atas selama 30 hari.</p>
+        <div style="font-size: 18px; font-weight: bold; color: var(--primary);">Rp 150.000</div>
+        <button class="btn-pay" onclick="bayarSponsor()">Beli Fitur Sponsor</button>
+    </div>
+</div>
+
+<a href="#" class="fab" onclick="tambahPostingan()">+</a>
+
+<script>
+    function googleLogin() {
+        alert("Membuka Login Google...");
+    }
+
+    function bayarSponsor() {
+        alert("Anda akan diarahkan ke pembayaran Rp 150.000 untuk fitur Sematkan Postingan.");
+    }
+
+    function tambahPostingan() {
+        alert("Silahkan login dulu untuk mulai posting.");
+    }
+</script>
+
+</body>
+</html>
+<div id="subscription-section" style="margin-top: 50px; padding-top: 20px; border-top: 2px dashed #ccc;">
+    <h3 style="text-align: center;">Pilih Paket Tayang</h3>
+    
+    <div style="display: flex; flex-direction: column; gap: 15px;">
+        
+        <div style="background: white; border: 1px solid #ddd; padding: 15px; border-radius: 10px;">
+            <div style="font-weight: bold; font-size: 18px;">Paket Trial</div>
+            <p style="font-size: 12px; color: #666;">Postingan aktif selama 7 hari. Setelah itu otomatis terhapus.</p>
+            <div style="font-size: 20px; font-weight: bold; margin-bottom: 10px;">Gratis</div>
+            <button style="width: 100%; padding: 10px; border: 1px solid #333; background: none; border-radius: 5px;">Pilih Paket</button>
+        </div>
+
+        <div style="background: #fff9e6; border: 2px solid #ffc107; padding: 15px; border-radius: 10px; position: relative;">
+            <div style="position: absolute; top: -10px; right: 10px; background: #ffc107; font-size: 10px; padding: 2px 10px; border-radius: 10px; font-weight: bold;">POPULER</div>
+            <div style="font-weight: bold; font-size: 18px;">Langganan Bulanan</div>
+            <p style="font-size: 12px; color: #666;">Postingan kamu gak bakal hilang selama berlangganan aktif.</p>
+            <div style="font-size: 20px; font-weight: bold; margin-bottom: 10px;">Rp 20.000 <span style="font-size: 12px; font-weight: normal;">/bulan</span></div>
+            <button style="width: 100%; padding: 10px; background: #333; color: white; border: none; border-radius: 5px; font-weight: bold;" onclick="bayar('Premium')">Langganan Sekarang</button>
+        </div>
+
+        <div style="background: #fff0f0; border: 2px solid #da291c; padding: 15px; border-radius: 10px;">
+            <div style="font-weight: bold; font-size: 18px; color: #da291c;">Sponsor Utama</div>
+            <p style="font-size: 12px; color: #666;">Postingan langsung muncul di paling atas (Sematkan) selama 30 hari.</p>
+            <div style="font-size: 20px; font-weight: bold; margin-bottom: 10px;">Rp 150.000</div>
+            <button style="width: 100%; padding: 10px; background: #da291c; color: white; border: none; border-radius: 5px; font-weight: bold;" onclick="bayar('Sponsor')">Sematkan Postingan</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function bayar(paket) {
+        alert("Kamu memilih paket: " + paket + "\n\nSistem akan menghubungkan ke WhatsApp Admin / Payment Gateway untuk pembayaran.");
+    }
+</script>
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Produk">
+    <div class="card-content">
+        <div class="card-title">Sepatu Sport Merah</div>
+        <div class="card-price">Rp 890.000</div>
+        <div onclick="bukaProfil('Budi Sepatu')" style="font-size: 11px; color: #007bff; cursor: pointer; margin-bottom: 8px;">👤 Penjual: Budi Sepatu</div>
+        
+        <button onclick="beliProduk('Sepatu Sport Merah')" style="width: 100%; background: #28a745; color: white; border: none; padding: 5px; border-radius: 4px; font-weight: bold;">Beli</button>
+    </div>
+</div>
